@@ -156,8 +156,67 @@ a:focus-visible {
   height: auto;
 }
 
-#projetos {
+#trajetoria {
   background-color: black;
+}
+
+.linha-do-tempo {
+  list-style: none;
+}
+
+.linha-do-tempo li {
+  position: relative;
+  display: grid;
+  grid-template-columns: 200px 1fr;
+  gap: 88px;
+  padding-bottom: 48px;
+}
+
+.linha-do-tempo li:last-child {
+  padding-bottom: 0;
+}
+
+/* a linha liga um marcador ao próximo */
+.linha-do-tempo li:not(:last-child)::before {
+  content: '';
+  position: absolute;
+  left: 243px;
+  top: 6px;
+  bottom: -6px;
+  width: 2px;
+  background-color: #1f5a5a;
+}
+
+.linha-do-tempo li::after {
+  content: '';
+  position: absolute;
+  left: 235px;
+  top: 6px;
+  width: 18px;
+  height: 18px;
+  background-color: #009393;
+}
+
+.linha-do-tempo .atual::after {
+  background-color: aqua;
+}
+
+.linha-do-tempo h3 {
+  margin-bottom: 4px;
+}
+
+.periodo {
+  color: #9db5a6;
+  text-align: right;
+}
+
+.onde {
+  font-weight: 600;
+}
+
+.onde + p {
+  margin-top: 8px;
+  max-width: 60ch;
 }
 
 .projetos {
@@ -172,7 +231,7 @@ a:focus-visible {
   display: flex;
   flex-direction: column;
   padding: 28px;
-  background-color: #0b1a12;
+  background-color: black;
 }
 
 .tecnologias {
@@ -199,6 +258,24 @@ a:focus-visible {
 
   .sobre {
     gap: 32px;
+  }
+
+  .linha-do-tempo li {
+    grid-template-columns: 1fr;
+    gap: 4px;
+    padding-left: 42px;
+  }
+
+  .linha-do-tempo li:not(:last-child)::before {
+    left: 8px;
+  }
+
+  .linha-do-tempo li::after {
+    left: 0;
+  }
+
+  .periodo {
+    text-align: left;
   }
 }
 
