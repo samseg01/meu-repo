@@ -1,108 +1,131 @@
 * {
-  margin: 0px;
-  padding: 0px;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  /* 1px do layout original, que encolhe junto quando a tela é menor que ele */
+  --u: min(1px, 100vw / 760, 100vh / 800);
+}
+
+html {
+  scroll-behavior: smooth;
 }
 
 body {
-  background-image: url('images\\tropical-green-leaves-background.jpg');
-  background-size: 100%;
-  background-position: 100%;
-  background-attachment: fixed;
+  background: #0b1a12 url('images/tropical-green-leaves-background.webp') center / cover fixed;
   color: violet;
-  height: 100vh;
-  width: 100%;
   font-family: 'Paytone One', sans-serif;
-  /**/
 }
-.tela1{
-  height: 100vh;
-  width: 100%;
+
+.tela1 {
+  position: relative;
+  min-height: 100vh;
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: center;
+  gap: calc(150 * var(--u));
 }
-
 
 @keyframes animationTxt {
   from { color: rgb(250, 243, 250); }
-  to { color: violet;}
+  to { color: violet; }
 }
 
-.aprt {
-  width: 660px;
-  height: 53vh;
-  display: flex;
-  flex-direction: column;
-  align-items: start;
-  justify-content: center;
+.apresentacao {
+  width: calc(690 * var(--u));
 }
 
-.text {
+.saudacao {
   display: flex;
-  flex-direction: row;
   align-items: end;
-  gap: 20px;
+  gap: calc(20 * var(--u));
 }
 
-.nome {
-  display: block;
-  height: 400px;
-  line-height: 121px;
-}
-
-.nomeTxt {
-  font-size: 164px;
-  animation: animationTxt 2s;
-  cursor:default;
-}
-
-.texto1 {
-  font-size: 60px;
-  line-height: 56px;
+.ola {
+  font-size: calc(60 * var(--u));
+  line-height: 0.93;
+  white-space: nowrap;
   animation: animationTxt 3s;
 }
 
+.nome {
+  font-size: calc(164 * var(--u));
+  font-weight: 400;
+  line-height: 0.74;
+  margin-top: calc(10 * var(--u));
+  cursor: default;
+  animation: animationTxt 2s;
+}
+
 .janela {
-  height: 105px;
-  width: 105px;
+  height: calc(105 * var(--u));
+  width: calc(105 * var(--u));
   background-color: rgba(0, 255, 255, 0.575);
+  transition: background-color 0.3s;
 }
 
 .janela:hover {
   background-color: transparent;
 }
 
-.footer{
-  width: 100%;
-  height: auto;
+.redes {
   display: flex;
-  flex-direction: row;
-  justify-content: center;
   gap: 25px;
-  margin-top: 50px;
 }
 
-img {
-  max-width: 40px;
+.redes a {
+  border-radius: 8px;
+  transition: transform 0.2s;
 }
 
-#down-button{
+.redes a:hover {
+  transform: scale(1.15);
+}
+
+.redes img {
+  display: block;
+}
+
+/* o ícone é preto e sumia no fundo escuro */
+.icone-github {
+  filter: invert(1);
+}
+
+a:focus-visible,
+button:focus-visible {
+  outline: 3px solid white;
+  outline-offset: 4px;
+}
+
+#down-button {
   position: absolute;
   bottom: 20px;
-  background-color: transparent;
-  background-image: url('images/animation-down.gif');
-  background-size: 150%;
-  background-position: center;
   height: 60px;
   width: 60px;
+  background: transparent url('images/animation-down.gif') center / 150%;
   border: none;
   border-radius: 40px;
+  cursor: pointer;
 }
 
 .tela2 {
   display: none;
-  width: 100%;
   height: 100vh;
   background-color: black;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+  }
 }

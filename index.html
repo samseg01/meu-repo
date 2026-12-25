@@ -1,55 +1,46 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Eu mermo</title>
-    <link rel="stylesheet" href="style.css">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gststic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Paytone+One&display=swap" rel="stylesheet">
-  </head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Samuel Seguins</title>
+  <meta name="description" content="Página pessoal de Samuel Seguins, com links para Instagram, GitHub e LinkedIn.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Paytone+One&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
 <body>
 
-<section class="tela1">
-  <section class="contet">
-    <div class="aprt">
-      <div class="text">
-        <p class="texto1">Olá, sou</p>
-        <div class="janela 1"></div>
-        <div class="janela 2"></div>
-        <div class="janela 3"></div>
-      </div>
-      <div class="nome"><p class="nomeTxt">SAMUEL SEGUINS</p></div>
+<main class="tela1">
+  <div class="apresentacao">
+    <div class="saudacao">
+      <p class="ola">Olá, sou</p>
+      <div class="janela"></div>
+      <div class="janela"></div>
+      <div class="janela"></div>
     </div>
-  </section>
+    <h1 class="nome">SAMUEL SEGUINS</h1>
+  </div>
 
-  <section class="footer">
-    <div class="instagram">
-      <a href="https://www.instagram.com/samuel_seguins/"><img src="images\instagram.png"></a>
-    </div>
-    <div class="github">
-      <a href="https://github.com/samseg01"><img src="images\github.png"></a>
-    </div>
-    <div class="linkedin">
-      <a href="https://www.linkedin.com/in/samuel-seguins/"><img src="images\linkedin.png"></a>
-    </div>
-  </section>
-  <button type="button" id="down-button"></button>
+  <nav class="redes" aria-label="Redes sociais">
+    <a href="https://www.instagram.com/samuel_seguins/"><img src="images/instagram.png" alt="Instagram" width="40" height="40"></a>
+    <a href="https://github.com/samseg01"><img class="icone-github" src="images/github.png" alt="GitHub" width="40" height="40"></a>
+    <a href="https://www.linkedin.com/in/samuel-seguins/"><img src="images/linkedin.png" alt="LinkedIn" width="40" height="40"></a>
+  </nav>
 
-</section>
+  <button type="button" id="down-button" aria-label="Ir para a próxima seção"></button>
+</main>
 
 <section class="tela2"></section>
 
 <script>
-  //const home = document.querySelector(".tela1");
-  const cont = document.querySelector(".tela2");
-  const btn = document.getElementById("down-button");
+  const tela2 = document.querySelector(".tela2");
 
-  btn.addEventListener('click', function(){
-    cont.style.display = 'block';
-  })
-
+  document.getElementById("down-button").addEventListener("click", () => {
+    tela2.style.display = "block";
+    tela2.scrollIntoView();
+  });
 </script>
 </body>
 </html>
