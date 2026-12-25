@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Samuel Seguins</title>
-  <meta name="description" content="Página pessoal de Samuel Seguins, com links para Instagram, GitHub e LinkedIn.">
+  <meta name="description" content="Página pessoal de Samuel Seguins, desenvolvedor de São Paulo: quem sou e meus projetos.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Paytone+One&display=swap">
@@ -12,7 +12,8 @@
 </head>
 <body>
 
-<main class="tela1">
+<main>
+<section class="tela1">
   <div class="apresentacao">
     <div class="saudacao">
       <p class="ola">Olá, sou</p>
@@ -29,18 +30,67 @@
     <a href="https://www.linkedin.com/in/samuel-seguins/"><img src="images/linkedin.png" alt="LinkedIn" width="40" height="40"></a>
   </nav>
 
-  <button type="button" id="down-button" aria-label="Ir para a próxima seção"></button>
+  <a class="descer" href="#sobre" aria-label="Ir para a seção sobre"></a>
+</section>
+
+<section class="secao sobre" id="sobre">
+  <img class="foto" src="images/foto-perfil.webp" alt="Samuel deitado na grama, de óculos e capuz" width="320" height="320" loading="lazy">
+  <div>
+    <h2>O próprio</h2>
+    <p>Sou dev em São Paulo, curioso e criativo, sempre explorando áreas e tecnologias novas. Gosto de pegar um problema e construir a solução do começo ao fim.</p>
+    <p>Meu primeiro contato com programação de fato foi no 1000DEVs, um bootcamp da Johnson &amp; Johnson. Foi lá que peguei as bases, em Java, e fiz conexões incríveis.</p>
+    <p>Fora do código, é música: toco piano, bateria e cavaquinho, e também produzo.</p>
+  </div>
+</section>
+
+<section class="secao" id="projetos">
+  <h2>Projetos</h2>
+  <ul class="projetos">
+    <li class="projeto">
+      <h3>Deck</h3>
+      <p>Rede social da noite em São Paulo: mostra o rolê de hoje perto de você, e dá para avisar que vai e chamar a turma.</p>
+      <p class="tecnologias">Web app</p>
+      <div class="links">
+        <a href="https://deckapp.com.br">Abrir o Deck</a>
+      </div>
+    </li>
+    <li class="projeto">
+      <h3>Galaxy</h3>
+      <p>IDE de Java para aprender orientação a objetos. Mostra as classes do projeto em um grafo interativo, ao lado do editor e do terminal.</p>
+      <p class="tecnologias">TypeScript, para Windows</p>
+      <div class="links">
+        <a href="https://github.com/samseg01/galaxy-ide/releases/latest">Baixar</a>
+        <a href="https://github.com/samseg01/galaxy-ide">Código</a>
+      </div>
+    </li>
+    <li class="projeto">
+      <h3>Claude Usage Monitor</h3>
+      <p>Widget que fica ao lado do relógio do Windows e mostra quanto da assinatura do Claude já foi usado.</p>
+      <p class="tecnologias">Rust, para Windows</p>
+      <div class="links">
+        <a href="https://github.com/samseg01/claude-usage-monitor/releases/latest">Baixar</a>
+        <a href="https://github.com/samseg01/claude-usage-monitor">Código</a>
+      </div>
+    </li>
+    <li class="projeto">
+      <h3>Kanban</h3>
+      <p>Lê os arquivos TODO.md espalhados pelos projetos e mostra tudo em um quadro. Mover um cartão atualiza o próprio arquivo.</p>
+      <p class="tecnologias">Electron, React e TypeScript</p>
+      <div class="links">
+        <a href="https://github.com/samseg01/kanban-claude">Código</a>
+      </div>
+    </li>
+  </ul>
+
+  <h3>Onde comecei</h3>
+  <p>Meus primeiros projetos com HTML, CSS e JavaScript, ainda no ar:
+    <a href="https://samseg01.github.io/piano/">Piano</a>,
+    <a href="https://samseg01.github.io/genius/">Genius</a>,
+    <a href="https://samseg01.github.io/vitrola/">Vitrola</a> e
+    <a href="https://samseg01.github.io/themes-slicer/">Themes Slicer</a>.
+  </p>
+</section>
 </main>
 
-<section class="tela2"></section>
-
-<script>
-  const tela2 = document.querySelector(".tela2");
-
-  document.getElementById("down-button").addEventListener("click", () => {
-    tela2.style.display = "block";
-    tela2.scrollIntoView();
-  });
-</script>
 </body>
 </html>
