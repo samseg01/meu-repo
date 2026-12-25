@@ -221,7 +221,7 @@ a:focus-visible {
 
 .projetos {
   display: grid;
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: repeat(3, 1fr);
   gap: 24px;
   margin-bottom: 64px;
   list-style: none;
@@ -230,8 +230,61 @@ a:focus-visible {
 .projeto {
   display: flex;
   flex-direction: column;
-  padding: 28px;
+  padding: 24px;
   background-color: black;
+}
+
+.projeto img {
+  width: calc(100% + 48px);
+  height: auto;
+  margin: -24px -24px 24px;
+}
+
+.destaque {
+  display: grid;
+  grid-template-columns: 1fr 1.7fr;
+  gap: 48px;
+  align-items: center;
+  margin-bottom: 24px;
+  padding: 40px;
+  background-color: black;
+}
+
+.destaque h3 {
+  font-size: 44px;
+}
+
+.destaque p + p {
+  margin-top: 12px;
+}
+
+.destaque > * {
+  min-width: 0;
+}
+
+.telas {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+
+.telas img {
+  width: 100%;
+  height: auto;
+  border: 1px solid #33403a;
+  border-radius: 16px;
+}
+
+#contato {
+  background-color: black;
+}
+
+.email {
+  display: inline-block;
+  margin: 16px 0 40px;
+  color: aqua;
+  font-size: clamp(20px, 5vw, 32px);
+  text-underline-offset: 6px;
 }
 
 .tecnologias {
@@ -246,6 +299,12 @@ a:focus-visible {
   margin-top: auto;
 }
 
+@media (max-width: 960px) {
+  .destaque {
+    grid-template-columns: 1fr;
+  }
+}
+
 @media (max-width: 760px) {
   .secao {
     padding-block: 64px;
@@ -258,6 +317,19 @@ a:focus-visible {
 
   .sobre {
     gap: 32px;
+  }
+
+  .destaque {
+    gap: 32px;
+    padding: 24px;
+  }
+
+  /* no celular as telas do Deck deslizam para o lado */
+  .telas {
+    grid-template-columns: repeat(3, 210px);
+    overflow-x: auto;
+    margin-right: -24px;
+    padding-right: 24px;
   }
 
   .linha-do-tempo li {

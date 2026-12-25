@@ -4,7 +4,17 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Samuel Seguins</title>
-  <meta name="description" content="Página pessoal de Samuel Seguins, desenvolvedor de São Paulo: quem sou e meus projetos.">
+  <meta name="description" content="Samuel Seguins, desenvolvedor full-stack em São Paulo. Minha trajetória e meus projetos.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://samseg01.github.io/meu-repo/">
+  <meta property="og:title" content="Samuel Seguins">
+  <meta property="og:description" content="Samuel Seguins, desenvolvedor full-stack em São Paulo. Minha trajetória e meus projetos.">
+  <meta property="og:image" content="https://samseg01.github.io/meu-repo/images/previa.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="pt_BR">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="images/icone.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Paytone+One&display=swap">
@@ -37,7 +47,7 @@
   <img class="foto" src="images/foto-perfil.webp" alt="Samuel deitado na grama, de óculos e capuz" width="320" height="320" loading="lazy">
   <div>
     <h2>O próprio</h2>
-    <p>Sou dev em São Paulo, curioso e criativo, sempre explorando áreas e tecnologias novas. Gosto de pegar um problema e construir a solução do começo ao fim.</p>
+    <p>Sou desenvolvedor full-stack em São Paulo, curioso e criativo, sempre explorando áreas e tecnologias novas. Gosto de pegar um problema e construir a solução do começo ao fim.</p>
     <p>Meu primeiro contato com programação de fato foi no 1000DEVs, um bootcamp da Johnson &amp; Johnson. Foi lá que peguei as bases, em Java, e fiz conexões incríveis.</p>
     <p>Fora do código, é música: toco piano, bateria e cavaquinho, e também produzo.</p>
   </div>
@@ -51,6 +61,7 @@
       <div>
         <h3>Analista Telecom Júnior, Desenvolvedor</h3>
         <p class="onde">Vivo (Telefônica Brasil)</p>
+        <p>Trabalho como desenvolvedor full-stack e com automações, na principal automação de configuração de roteadores de rede da área de engenharia.</p>
       </div>
     </li>
     <li>
@@ -96,16 +107,26 @@
 
 <section class="secao" id="projetos">
   <h2>Projetos</h2>
-  <ul class="projetos">
-    <li class="projeto">
+  <article class="destaque">
+    <div>
       <h3>Deck</h3>
-      <p>Rede social da noite em São Paulo: mostra o rolê de hoje perto de você, e dá para avisar que vai e chamar a turma.</p>
-      <p class="tecnologias">Web app</p>
+      <p>Rede social da noite em São Paulo, para descobrir lugares e rolês, conhecidos ou não.</p>
+      <p>Você escolhe a região e vê o que tem hoje, na lista ou no mapa. Dá para salvar as casas que curtir, avisar que vai e chamar a turma.</p>
+      <p class="tecnologias">Next.js, React, FastAPI e PostGIS</p>
       <div class="links">
         <a href="https://deckapp.com.br">Abrir o Deck</a>
       </div>
-    </li>
+    </div>
+    <div class="telas">
+      <img src="images/projetos/deck-regioes.webp" alt="Tela do Deck para escolher a região: Augusta, Pinheiros, República ou Vila Madalena" width="520" height="1125" loading="lazy">
+      <img src="images/projetos/deck-hoje.webp" alt="Tela inicial do Deck com o rolê de hoje à noite e o mapa da região" width="520" height="1125" loading="lazy">
+      <img src="images/projetos/deck-mapa.webp" alt="Mapa do Deck com uma balada selecionada na região da Augusta" width="520" height="1125" loading="lazy">
+    </div>
+  </article>
+
+  <ul class="projetos">
     <li class="projeto">
+      <img src="images/projetos/galaxy.webp" alt="Galaxy com o código de uma classe Java ao lado do grafo de classes" width="960" height="600" loading="lazy">
       <h3>Galaxy</h3>
       <p>IDE de Java para aprender orientação a objetos. Mostra as classes do projeto em um grafo interativo, ao lado do editor e do terminal.</p>
       <p class="tecnologias">TypeScript, para Windows</p>
@@ -115,6 +136,7 @@
       </div>
     </li>
     <li class="projeto">
+      <img src="images/projetos/claude-usage-monitor.webp" alt="Widget mostrando 31% da sessão e 50% da semana usados" width="560" height="350" loading="lazy">
       <h3>Claude Usage Monitor</h3>
       <p>Widget que fica ao lado do relógio do Windows e mostra quanto da assinatura do Claude já foi usado.</p>
       <p class="tecnologias">Rust, para Windows</p>
@@ -124,6 +146,7 @@
       </div>
     </li>
     <li class="projeto">
+      <img src="images/projetos/kanban.webp" alt="Quadro com tarefas de exemplo nas colunas Backlog, Fazendo, Bloqueado e Em teste" width="960" height="600" loading="lazy">
       <h3>Kanban</h3>
       <p>Lê os arquivos TODO.md espalhados pelos projetos e mostra tudo em um quadro. Mover um cartão atualiza o próprio arquivo.</p>
       <p class="tecnologias">Electron, React e TypeScript</p>
@@ -140,6 +163,17 @@
     <a href="https://samseg01.github.io/vitrola/">Vitrola</a> e
     <a href="https://samseg01.github.io/themes-slicer/">Themes Slicer</a>.
   </p>
+</section>
+
+<section class="secao" id="contato">
+  <h2>Contato</h2>
+  <p>Quer conversar sobre um projeto ou uma ideia? Me escreva.</p>
+  <a class="email" href="mailto:samuelseguins@gmail.com">samuelseguins@gmail.com</a>
+  <nav class="redes" aria-label="Redes sociais, no fim da página">
+    <a href="https://www.instagram.com/samuel_seguins/"><img src="images/instagram.png" alt="Instagram" width="40" height="40"></a>
+    <a href="https://github.com/samseg01"><img class="icone-github" src="images/github.png" alt="GitHub" width="40" height="40"></a>
+    <a href="https://www.linkedin.com/in/samuel-seguins/"><img src="images/linkedin.png" alt="LinkedIn" width="40" height="40"></a>
+  </nav>
 </section>
 </main>
 

@@ -8,6 +8,6 @@ Para rodar localmente, abra o `index.html` no navegador.
 
 ## Estrutura
 
-- `index.html`: apresentação, sobre, trajetória e projetos
+- `index.html`: apresentação, sobre, trajetória, projetos e contato
 - `style.css`: estilos
-- `images/`: fundo, foto, ícones das redes e animação da seta
+- `images/`: fundo, foto, ícones, prévia do link e capturas dos projetos
